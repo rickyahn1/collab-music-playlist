@@ -1,0 +1,19 @@
+{
+  "name": "playlist-backend",
+  "version": "1.0.0",
+  "description": "Backend for collaborative playlist builder",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2"
+  }
+}
+
